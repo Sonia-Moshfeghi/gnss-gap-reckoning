@@ -1,0 +1,9 @@
+# study outputs and data: never commit
+*.csv
+*.jsonl
+*_summary.txt
+reference_summary.txt
+osm_cache/
+*.pdf
+*.png
+__pycache__/
